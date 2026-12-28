@@ -1,0 +1,8 @@
+library_paths:
+- /home/deck/.local/share/Steam/steamapps
+download_path: /home/deck/.var/app/moe.nomm.Nomm/data/mods-downloaded
+staging_path: /home/deck/.var/app/moe.nomm.Nomm/data/mods-staged
+nexus_api_key: MVdnZXlsSHRqaGsyTUxRL1Z5Y3hlM0ZHNGkzS0NSMWR6eE9kUWxySUgvQlE2VjhBeWl1cVJ3OHhmWEo1VkMrYy0td3Z6Y1F6eE1CT3NOY1VnSlpJZ00zZz09--557c2d41fef74ef873755f82a0305318aa8d5130
+number_of_times_locked: 0
+ignored_libraries: []
+last_selected_game: dashboard
